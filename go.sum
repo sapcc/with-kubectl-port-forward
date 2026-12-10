@@ -1,4 +1,4 @@
-github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2 h1:AOJQzvN1D3ZENV7IViVpStmezptReUxaoUYgxRX0E6E=
-github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2/go.mod h1:ZZEL8fOsa5gQwEJpHwULffYF9uY/w1q5O0w3Yb8MgFA=
+github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063 h1:smFmyaGmqyXc/lNUXWmMjnnkmYhGKc0SlG4v9QYk0Po=
+github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063/go.mod h1:XQe6xOsaN1jj6GXNG2LIMJUXQDBEHlIA+iiSS9HfCic=
 go.xyrillian.de/gg v1.22.0 h1:PmGC4oL1g24hJhO7r5f9iVSiC+OsphmPvOdG0KG0qqo=
 go.xyrillian.de/gg v1.22.0/go.mod h1:vtnzywY+fM0yVNdPZ1aunjhE/P0iBs7t/rB9rCo6hFE=
